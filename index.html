@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raya - ATM XML Formatter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <header class="top-nav fade-in">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <img src="Raya.png" alt="Raya Logo" class="nav-logo" />
+        <span class="nav-title">ATM XML Formatter</span>
+      </div>
+      <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Theme">🌙</button>
+    </div>
+  </header>
+
+  <main class="app">
+    <section class="hero fade-in delay-1">
+      <h1>ATM XML Formatter</h1>
+      <p>Drag & drop your XML file, preview it in the browser, then download a formatted text copy.</p>
+    </section>
+
+    <section id="dropZone" class="drop-zone fade-in delay-2" tabindex="0">
+      <div class="drop-icon">📄</div>
+      <h2>Drag & Drop XML File Here</h2>
+      <p>or click to choose a file</p>
+      <input id="fileInput" type="file" accept=".xml,text/xml,application/xml,.txt" hidden />
+    </section>
+
+    <section class="toolbar fade-in delay-3">
+      <div class="file-info">
+        <strong>File:</strong>
+        <span id="fileName">No file selected</span>
+      </div>
+
+      <div class="actions">
+        <button id="formatBtn" disabled>Format XML</button>
+        <button id="copyBtn" disabled>Copy XML</button>
+        <button id="downloadBtn" disabled>Download XML</button>
+        <button id="clearBtn" disabled>Clear</button>
+      </div>
+    </section>
+
+    <section class="viewer-card fade-in delay-3">
+      <div class="viewer-header">
+        <h2>Formatted XML Preview</h2>
+        <div id="statusBadge" class="badge waiting">
+          <span class="status-dot"></span>
+          <span id="statusText">Waiting for file</span>
+        </div>
+      </div>
+      <pre id="output" class="output">Result will appear here...</pre>
+    </section>
+  </main>
+
+  <footer class="footer fade-in delay-3">
+    <div class="footer-container">
+      <div class="footer-copyright">
+        © 2026 <span class="brand-highlight">Raya Corp</span>. All Rights Reserved.
+      </div>
+      <div class="footer-credits">
+        Engineered & developed by<span class="developer-name">Ahmed Khaled</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
